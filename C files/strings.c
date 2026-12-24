@@ -1,7 +1,6 @@
 //Copyright 2023 Mitchell E Wise
 //SPDX-License-Identifier: Apache-2.0
 
-
 #include <stdio.h>
 #include <string.h>
 int main (){
