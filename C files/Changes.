@@ -73,3 +73,6 @@ structFunctions.c
 July 7 2026.
 A new file was added it changes string value to a variable using strcpy with less risk of buffer overflow.
 August 17 2026.
+A new file was added. BinHexProgram.c. it is  similar  to the one in Cstrings.c except it Has the header file and other code to 
+make a stand alone program. As well this one indents the printf statements 4 spaces.
+December 30 2026.
