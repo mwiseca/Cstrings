@@ -1,1 +1,5 @@
-This is for the older versions of Cstrings.
+This is for the older versions of Cstrings and alternative ways of building it.
+A new file was added CstringsP.c.
+Its the same as Cstrings.c except some of the user inputs have been eliminated and 
+hardcoded the values to the variables.
+December 31 2026.
